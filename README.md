@@ -88,7 +88,7 @@ Automation system built with Google Workspace to reduce the foundation's manual 
 <p align="center">
   <a href="https://github.com/miriamyi01/FundacionLeonXII"><img src="https://img.shields.io/badge/Fundaci%C3%B3n%20Le%C3%B3n%20XIII-DB4078?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="https://github.com/miriamyi01/Data_Challenge"><img src="https://img.shields.io/badge/Data%20Challenge-8C29E2?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/miriamyi01/Data-Structures-and-Algorithms"><img src="https://img.shields.io/badge/Data%20Structures%20and%20Algorithms-DB4078?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/miriamyi01/Websites"><img src="https://img.shields.io/badge/Websites-DB4078?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="https://github.com/miriamyi01?tab=repositories"><img src="https://img.shields.io/badge/All%20Repositories-8C29E2?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
